@@ -1,8 +1,12 @@
-# Applied machine learning & data science
+# Mohammed Faisal
 
-My background includes data science at IBM and teaching and graduate research at the University of North Texas. The work here spans computer vision, text analysis, and reproducible machine learning experiments.
+**AI/ML Engineer · Data Scientist**
 
-[Connect on LinkedIn](https://www.linkedin.com/in/mohammed-faisal-771b8818b/) · [Explore my repositories](https://github.com/faisu07?tab=repositories)
+I work across AI engineering and applied data science, with experience as a Senior AI Data Engineer at Navon Tech and a Data Scientist at IBM. My background also includes teaching and graduate research at the University of North Texas.
+
+I’m exploring AI/ML engineering and data scientist roles, with interests in voice AI, computer vision, and model evaluation. The projects below show how I frame a problem, evaluate a method, and document the results.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/mohammedfaisal1/) · [Explore my repositories](https://github.com/faisu07?tab=repositories)
 
 ## Selected work
 
